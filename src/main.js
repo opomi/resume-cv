@@ -38,7 +38,7 @@ const page = `<article>
         <img src=${skill} alt="">
         专业技能
       </h2>
-      <p><strong>前端与工程化：</strong>TypeScript、JavaScript、React、Vite、Rspack、Less、Chart.js、ECharts，熟悉组件化架构、流式渲染与工程构建优化。</p>
+      <p><strong>工程化与技术栈：</strong>TypeScript、JavaScript、React、Vite、Rspack、Less、Chart.js、ECharts，熟悉组件化架构、流式渲染与工程构建优化。</p>
       <p><strong>AI 应用与工作流：</strong>Prompt 工程、上下文管理、Agent 工作流编排、多模态交互与溯源机制设计，日常重度使用 AI 编程与 Agent 工具进行开发提效。</p>
       <p><strong>后端与协作工具：</strong>了解 / 掌握 Python 与后端接口、数据库及部署调优 <span class="todo">[按实际熟练度核对，如：具备 Python 数据/脚本与接口联调能力]</span>，熟悉 Git 协作与自动化流程集成。</p>
     </section>
@@ -58,7 +58,7 @@ const page = `<article>
           <h4>工作描述</h4>
           <p>负责 AI 分析与洞察产品、研发效能自动化及个人 AI 工具建设，聚焦 AI 原生工作流、Agent 落地与复杂信息流转场景的端到端交付。</p>
           <h4>参与以下项目：</h4>
-          <li><em>AI Insight / ConsumerLens（AI 分析与洞察产品）｜ 核心前端开发</em></li>
+          <li><em>AI Insight / ConsumerLens（AI 分析与洞察产品）｜ 核心开发</em></li>
           <h5>场景与痛点</h5>
           <p>面向业务洞察与分析场景，解决复杂信息流转慢、多任务并发展示卡顿以及模型输出“黑盒 / 难溯源”导致的信任与核对成本高问题。</p>
           <h5>方案与落地</h5>
@@ -94,7 +94,7 @@ const page = `<article>
             <span>2023.04 -- 2025.05</span>
           </header>
           <h4>工作描述</h4>
-          <p>负责自动化翻译平台与多套金融风控管理系统的维护与重构；基于微前端架构兼容多个风控工程历史版本，负责历史功能的渐进式重构升级。</p>
+          <p>负责自动化翻译平台与多套金融风控管理系统的维护与重构；基于微应用架构兼容多个风控工程历史版本，负责历史功能的渐进式重构升级。</p>
           <h4>参与以下项目：</h4>
           <li><em>自动化翻译系统</em></li>
           <p>维护 <strong>NestJS</strong> 翻译系统并接入 Google 翻译 API；用 <strong>AST 语法解析</strong>替换正则提升文案提取准确率；单部署架构改为<strong>多项目共部署</strong>（部署频率约 -70%）；SQLite 迁移至线上 <strong>MySQL</strong>（Prisma ORM）；<strong>Jenkins + Docker</strong> 自动化部署。</p>
@@ -131,8 +131,8 @@ const page = `<article>
           <h4>工作描述</h4>
           <p>基于<strong>腾讯企点</strong>互动平台，开发二级债券交易系统。</p>
           <h4>参与以下项目：</h4>
-          <li><em>债券交易系统维护与前端组件库网页部署</em></li>
-          <p>组件库官网优化与 <strong>Jenkins</strong> 构建，支持开发环境展示，提升前端与 UI 沟通效率；开发兼容 IE 的 H5 抽奖活动页，推广新功能并提升日活。</p>
+          <li><em>债券交易系统维护与组件库网页部署</em></li>
+          <p>组件库官网优化与 <strong>Jenkins</strong> 构建，支持开发环境展示，提升研发与 UI 沟通效率；开发兼容 IE 的 H5 抽奖活动页，推广新功能并提升日活。</p>
           <p><strong>技术栈：webpack + Jenkins + gatsby + react + ant design / vue</strong></p>
         </li>
       </ol>
