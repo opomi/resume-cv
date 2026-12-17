@@ -62,7 +62,7 @@
         <li>
           <header>
             <h3>\u6570\u9614\u79D1\u6280</h3>
-            <span>2025.08 -- 2026.05</span>
+            <span>2025.08 -- 2026.06</span>
           </header>
           <h4>\u5DE5\u4F5C\u63CF\u8FF0</h4>
           <p>\u8D1F\u8D23 AI \u5206\u6790\u4E0E\u6D1E\u5BDF\u4EA7\u54C1\u3001\u7814\u53D1\u6548\u80FD\u81EA\u52A8\u5316\u53CA\u4E2A\u4EBA AI \u5DE5\u5177\u5EFA\u8BBE\uFF0C\u805A\u7126 AI \u539F\u751F\u5DE5\u4F5C\u6D41\u3001Agent \u843D\u5730\u4E0E\u590D\u6742\u4FE1\u606F\u6D41\u8F6C\u573A\u666F\u7684\u7AEF\u5230\u7AEF\u4EA4\u4ED8\u3002</p>
