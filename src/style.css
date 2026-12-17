@@ -194,6 +194,16 @@
       justify-content: space-between;
     }
 
+    /* 待补充/核对标记：投递前请逐项替换并删除未填写项 */
+    .todo {
+      background: #fff3cd;
+      color: #b8860b;
+      border: 1px dashed #e0a800;
+      border-radius: 3px;
+      padding: 1px 5px;
+      font-size: .85em;
+    }
+
 
     .skills {}
 
