@@ -1,7 +1,4 @@
 (() => {
-  // src/images/trans.png
-  var trans_default = "data:image/png;base64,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";
-
   // src/images/contact.png
   var contact_default = "data:image/png;base64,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";
 
@@ -15,17 +12,10 @@
   var work_default = "data:image/png;base64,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";
 
   // src/main.js
-  var isEn = localStorage.getItem("isEn") || "0";
-  var pageCn = `<article>
-    <div class="language">
-    <img src=${trans_default} alt="">
-    English
-    </div>
+  var page = `<article>
     <section class="bio">
       <h1 class='mid'>\u4E01\u5B81</h1>
-      <p class="mid1">
-        \u5973 | 27\u5C81 | \u524D\u7AEF\u5F00\u53D1\u5DE5\u7A0B\u5E08 | \u6DF1\u5733 | \u5DE5\u4F5C\u7ECF\u9A8C5\u5E74
-      </p >
+      <p class="mid1">\u76EE\u6807\u5C97\u4F4D\uFF1AFDE \u6548\u80FD\u5DE5\u7A0B\u5E08 | \u6DF1\u5733 | 6 \u5E74\u5F00\u53D1\u7ECF\u9A8C</p>
     </section>
 
     <section class="contact">
@@ -34,304 +24,102 @@
         <img src=${contact_default} alt="">
         \u8054\u7CFB\u65B9\u5F0F
       </h2>
-        <p>
-          \u624B\u673A\uFF1A<a class="ab" href="tel:13267790335">13267790335</a> | \u5FAE\u4FE1\uFF1Anding16 | \u90AE\u7BB1\uFF1A<a class="ab" href="mailto:16nding@gmail.com">16nding@gmail.com</a>
-        </p>
+      <p>
+        \u624B\u673A\uFF1A<a class="ab" href="tel:13267790335">13267790335</a> | \u5FAE\u4FE1\uFF1Anding16 | \u90AE\u7BB1\uFF1A<a class="ab" href="mailto:16nding@gmail.com">16nding@gmail.com</a>
+      </p>
+      <p>\u7B80\u5386\u94FE\u63A5\uFF1A<a class='ab' href="https://opomi.github.io/resume-cv/">https://opomi.github.io/resume-cv/</a></p>
+    </section>
 
-        <p>\u7B80\u5386\u5730\u5740\uFF1A<a class='ab' href="https://vouis.github.io/resume-cv/dist/index.html">https://vouis.github.io/resume-cv/dist/index.html</a></p>
+    <section class="advantage">
+      <br>
+      <h2>
+        <img src=${skill_default} alt="">
+        \u6838\u5FC3\u4F18\u52BF
+      </h2>
+      <p><strong>6 \u5E74\u5F00\u53D1\u7ECF\u9A8C\uFF0C\u72EC\u7ACB\u7AEF\u5230\u7AEF\u4EA4\u4ED8\uFF1A</strong>\u719F\u6089 React\u3001TypeScript\u3001Vite\u3001Rspack\u3001Less \u53CA Chart.js / ECharts \u6570\u636E\u53EF\u89C6\u5316\uFF0C\u80FD\u4ECE\u9700\u6C42\u62C6\u89E3\u3001\u65B9\u6848\u8BBE\u8BA1\u5230\u5F00\u53D1\u3001\u8054\u8C03\u3001\u90E8\u7F72\u4E0E\u9A8C\u6536\u72EC\u7ACB\u63A8\u8FDB\uFF0C\u4E60\u60EF\u4EE5\u201C\u4E00\u4EBA\u56E2\u961F\u201D\u8282\u594F\u95ED\u73AF\u7ED3\u679C\u3002</p>
+      <p><strong>AI \u539F\u751F\u5DE5\u4F5C\u6D41\u4E0E Agent \u5B9E\u6218\u6D3E\uFF1A</strong>\u9AD8\u9891\u4F7F\u7528 Claude Code\u3001Codex\u3001Gemini CLI\u3001Cursor \u7B49 AI \u7F16\u7A0B\u4E0E Agent \u5DE5\u5177\uFF0C\u5177\u5907 Prompt / \u4E0A\u4E0B\u6587\u8BBE\u8BA1\u3001\u591A Agent \u534F\u4F5C\u4E0E\u5DE5\u4F5C\u6D41\u81EA\u52A8\u5316\u843D\u5730\u7ECF\u9A8C\uFF0C\u6CE8\u91CD\u4EE5\u4EFB\u52A1\u6210\u529F\u7387\u3001\u7A33\u5B9A\u6027\u548C\u5B9E\u9645\u6548\u7387\u63D0\u5347\u8861\u91CF\u6548\u679C\u3002</p>
+      <p><strong>\u590D\u6742\u4FE1\u606F\u6D41\u8F6C\u4E0E\u4E1A\u52A1\u573A\u666F\u7FFB\u8BD1\uFF1A</strong>\u957F\u671F\u8D1F\u8D23 AI \u5206\u6790\u7C7B\u4E0E\u6570\u636E\u7C7B\u4EA7\u54C1\u6784\u5EFA\uFF0C\u64C5\u957F\u5C06\u6A21\u7CCA\u4E1A\u52A1\u8BC9\u6C42\u62C6\u89E3\u4E3A\u53EF\u6267\u884C\u6D41\u7A0B\u4E0E\u4EA4\u4E92\u65B9\u6848\uFF0C\u5E76\u901A\u8FC7\u81EA\u7814\u5DE5\u5177\u4E0E\u81EA\u52A8\u5316\u811A\u672C\u63D0\u5347\u7814\u53D1\u4E0E\u65E5\u5E38\u534F\u4F5C\u6548\u80FD\u3002</p>
+    </section>
 
-        <div class="page">
-          <p class="github">
-            <span>Github\uFF1A</span>
-            <a class='ab' href="https://github.com/vouis">https://github.com/vouis</a>
-          </p>
-        </div>
+    <section class="skills">
+      <br>
+      <h2>
+        <img src=${skill_default} alt="">
+        \u4E13\u4E1A\u6280\u80FD
+      </h2>
+      <p><strong>\u524D\u7AEF\u4E0E\u5DE5\u7A0B\u5316\uFF1A</strong>TypeScript\u3001JavaScript\u3001React\u3001Vite\u3001Rspack\u3001Less\u3001Chart.js\u3001ECharts\uFF0C\u719F\u6089\u7EC4\u4EF6\u5316\u67B6\u6784\u3001\u6D41\u5F0F\u6E32\u67D3\u4E0E\u5DE5\u7A0B\u6784\u5EFA\u4F18\u5316\u3002</p>
+      <p><strong>AI \u5E94\u7528\u4E0E\u5DE5\u4F5C\u6D41\uFF1A</strong>Prompt \u5DE5\u7A0B\u3001\u4E0A\u4E0B\u6587\u7BA1\u7406\u3001Agent \u5DE5\u4F5C\u6D41\u7F16\u6392\u3001\u591A\u6A21\u6001\u4EA4\u4E92\u4E0E\u6EAF\u6E90\u673A\u5236\u8BBE\u8BA1\uFF0C\u65E5\u5E38\u91CD\u5EA6\u4F7F\u7528 AI \u7F16\u7A0B\u4E0E Agent \u5DE5\u5177\u8FDB\u884C\u5F00\u53D1\u63D0\u6548\u3002</p>
+      <p><strong>\u540E\u7AEF\u4E0E\u534F\u4F5C\u5DE5\u5177\uFF1A</strong>\u4E86\u89E3 / \u638C\u63E1 Python \u4E0E\u540E\u7AEF\u63A5\u53E3\u3001\u6570\u636E\u5E93\u53CA\u90E8\u7F72\u8C03\u4F18 <span class="todo">[\u6309\u5B9E\u9645\u719F\u7EC3\u5EA6\u6838\u5BF9\uFF0C\u5982\uFF1A\u5177\u5907 Python \u6570\u636E/\u811A\u672C\u4E0E\u63A5\u53E3\u8054\u8C03\u80FD\u529B]</span>\uFF0C\u719F\u6089 Git \u534F\u4F5C\u4E0E\u81EA\u52A8\u5316\u6D41\u7A0B\u96C6\u6210\u3002</p>
+    </section>
+
+    <section class="projects">
+      <br>
+      <h2>
+        <img src=${work_default} alt="">
+        \u9879\u76EE\u4E0E\u5B9E\u8DF5\u7ECF\u5386
+      </h2>
+      <ol>
+        <li>
+          <header>
+            <h3>AI Insight / ConsumerLens\uFF08AI \u5206\u6790\u4E0E\u6D1E\u5BDF\u4EA7\u54C1\uFF09</h3>
+            <span>\u6838\u5FC3\u524D\u7AEF\u5F00\u53D1</span>
+          </header>
+          <p><span class="todo">[\u5F85\u8865\u5145\uFF1A\u5408\u4F5C\u516C\u53F8/\u56E2\u961F\u3001\u5177\u4F53\u65F6\u95F4]</span></p>
+          <h4>\u573A\u666F\u4E0E\u75DB\u70B9</h4>
+          <p>\u9762\u5411\u4E1A\u52A1\u6D1E\u5BDF\u4E0E\u5206\u6790\u573A\u666F\uFF0C\u89E3\u51B3\u590D\u6742\u4FE1\u606F\u6D41\u8F6C\u6162\u3001\u591A\u4EFB\u52A1\u5E76\u53D1\u5C55\u793A\u5361\u987F\u4EE5\u53CA\u6A21\u578B\u8F93\u51FA\u201C\u9ED1\u76D2 / \u96BE\u6EAF\u6E90\u201D\u5BFC\u81F4\u7684\u4FE1\u4EFB\u4E0E\u6838\u5BF9\u6210\u672C\u9AD8\u95EE\u9898\u3002</p>
+          <h4>\u65B9\u6848\u4E0E\u843D\u5730</h4>
+          <p>\u8BBE\u8BA1\u5E76\u5B9E\u73B0\u987A\u5E8F\u4EFB\u52A1\u8C03\u5EA6\u4E0B\u7684<strong>\u6D41\u5F0F\u6E32\u67D3\u673A\u5236</strong>\u4E0E <strong>SSE \u6570\u636E\u7BA1\u9053</strong>\uFF0C\u4F18\u5316\u957F\u94FE\u8DEF\u5206\u6790\u7ED3\u679C\u7684\u589E\u91CF\u5448\u73B0\u4E0E\u4EA4\u4E92\u4F53\u9A8C\u3002</p>
+          <p>\u6784\u5EFA <strong>Markdown / HTML \u62A5\u544A\u89E3\u6790</strong>\u4E0E<strong>\u8BC1\u636E\u94FE\u6EAF\u6E90\u7EC4\u4EF6</strong>\uFF0C\u652F\u6301\u591A\u6A21\u6001\u6587\u4EF6 / \u56FE\u7247\u8F93\u5165\uFF0C\u63D0\u5347\u5206\u6790\u7ED3\u8BBA\u7684\u53EF\u6838\u67E5\u6027\u4E0E\u4E1A\u52A1\u53EF\u7528\u6027\u3002</p>
+          <p>\u914D\u5408\u63A5\u5165\u591A\u6E20\u9053\u767B\u5F55\u4E0E\u6838\u5FC3\u4EA4\u4E92\u94FE\u8DEF\uFF0C\u4FDD\u969C\u590D\u6742\u5206\u6790\u573A\u666F\u4E0B\u7684\u7A33\u5B9A\u4EA4\u4ED8\u3002</p>
+          <h4>\u7ED3\u679C\u4E0E\u6C89\u6DC0</h4>
+          <p><span class="todo">[\u5F85\u8865\u5145\uFF1A\u91CF\u5316\u6307\u6807\uFF0C\u5982\u9996\u5C4F/\u6D41\u5F0F\u54CD\u5E94\u4F53\u9A8C\u63D0\u5347 X%\u3001\u6838\u5BF9\u8017\u65F6\u964D\u4F4E X% \u6216\u7EBF\u4E0A\u7A33\u5B9A\u6027\u6307\u6807]</span></p>
+          <div class="page2"></div>
+        </li>
+
+        <li>
+          <header>
+            <h3>OpenClaw \u5DE5\u4F5C\u6D41\u96C6\u6210\u4E0E\u7814\u53D1\u6548\u80FD\u81EA\u52A8\u5316</h3>
+            <span>\u72EC\u7ACB\u642D\u5EFA\u4E0E\u843D\u5730</span>
+          </header>
+          <p><span class="todo">[\u5F85\u8865\u5145\uFF1A\u5177\u4F53\u65F6\u95F4]</span></p>
+          <h4>\u573A\u666F\u4E0E\u75DB\u70B9</h4>
+          <p>\u9488\u5BF9\u65E5\u5E38\u5F00\u53D1\u4E0E\u534F\u4F5C\u4E2D\u91CD\u590D\u6027\u64CD\u4F5C\u591A\u3001\u5206\u652F\u4E0E\u5408\u5E76\u8BF7\u6C42\u6D41\u8F6C\u7E41\u7410\u7684\u95EE\u9898\uFF0C\u63A2\u7D22\u901A\u8FC7 Agent \u4E0E\u6D88\u606F\u534F\u540C\u5DE5\u5177\u6253\u901A\u81EA\u52A8\u5316\u6267\u884C\u94FE\u8DEF\u3002</p>
+          <h4>\u65B9\u6848\u4E0E\u843D\u5730</h4>
+          <p>\u90E8\u7F72\u5E76\u914D\u7F6E <strong>OpenClaw Agent</strong> \u5B9E\u4F8B\uFF0C\u7ED3\u5408\u98DE\u4E66\u7FA4\u804A\u4E0E\u672C\u5730 Web \u770B\u677F\uFF0C\u5B9E\u73B0<strong>\u81EA\u52A8\u521B\u5EFA Git \u5206\u652F\u4E0E\u53D1\u8D77\u5408\u5E76\u8BF7\u6C42</strong>\u7B49\u7814\u53D1\u6548\u80FD\u81EA\u52A8\u5316\u80FD\u529B\u3002</p>
+          <p>\u6C89\u6DC0\u53EF\u590D\u7528\u7684 Agent \u5DE5\u4F5C\u6D41\u4E0E\u4EA4\u4E92\u914D\u7F6E\uFF0C\u5728\u591A\u5DE5\u5177\u534F\u540C\u73AF\u5883\u4E2D\u6301\u7EED\u9A8C\u8BC1\u4EFB\u52A1\u7A33\u5B9A\u6027\u4E0E\u4EBA\u673A\u53CD\u9988\u95ED\u73AF\u3002</p>
+          <h4>\u7ED3\u679C\u4E0E\u6C89\u6DC0</h4>
+          <p><span class="todo">[\u5F85\u8865\u5145\uFF1A\u6548\u7387\u63D0\u5347\uFF0C\u5982\u5355\u6B21\u5206\u652F/MR \u51C6\u5907\u8017\u65F6\u4ECE X \u5206\u949F\u964D\u81F3 X \u79D2\u3001\u7D2F\u8BA1\u81EA\u52A8\u5316\u5904\u7406 X \u7C7B\u4EFB\u52A1]</span></p>
+        </li>
+
+        <li>
+          <header>
+            <h3>dowhatlist\uFF08\u4E2A\u4EBA AI \u4EFB\u52A1\u4F18\u5148\u7EA7\u4E0E\u590D\u76D8\u5DE5\u5177\uFF09</h3>
+            <span>\u72EC\u7ACB\u8BBE\u8BA1\u4E0E\u5F00\u53D1</span>
+          </header>
+          <p><span class="todo">[\u5F85\u8865\u5145\uFF1A\u5177\u4F53\u65F6\u95F4]</span></p>
+          <h4>\u573A\u666F\u4E0E\u75DB\u70B9</h4>
+          <p>\u9762\u5BF9\u591A\u7EBF\u4EFB\u52A1\u5E76\u884C\u65F6\u5BB9\u6613\u51FA\u73B0\u4F18\u5148\u7EA7\u6447\u6446\u3001\u65F6\u95F4\u4F30\u7B97\u504F\u5DEE\u4E0E\u7F3A\u4E4F\u590D\u76D8\u6C89\u6DC0\u7684\u95EE\u9898\uFF0C\u5C1D\u8BD5\u7528 AI \u6784\u5EFA\u4E2A\u4EBA\u4EFB\u52A1\u4E0E\u6267\u884C\u95ED\u73AF\u5DE5\u5177\u3002</p>
+          <h4>\u65B9\u6848\u4E0E\u843D\u5730</h4>
+          <p>\u57FA\u4E8E <strong>LangChain</strong> \u4E0E <strong>SQL</strong> \u642D\u5EFA\u4EFB\u52A1\u4F18\u5148\u7EA7\u8BC4\u4F30\u4E0E\u590D\u76D8\u94FE\u8DEF\uFF0C\u652F\u6301\u4EFB\u52A1\u4EF7\u503C\u6253\u5206\u3001\u8017\u65F6\u9884\u4F30\u53CA\u5B8C\u6210\u540E\u590D\u76D8\u8BB0\u5F55\u3002</p>
+          <p>\u5728\u9AD8\u9891\u81EA\u7528\u4E2D\u6301\u7EED\u8FED\u4EE3\u63D0\u793A\u8BCD\u4E0E\u5224\u65AD\u89C4\u5219\uFF0C\u4F7F\u5DE5\u5177\u771F\u6B63\u878D\u5165\u65E5\u5E38\u4EFB\u52A1\u51B3\u7B56\u4E0E\u6267\u884C\u8282\u594F\u3002</p>
+          <h4>\u7ED3\u679C\u4E0E\u6C89\u6DC0</h4>
+          <p><span class="todo">[\u5F85\u8865\u5145\uFF1A\u5B9E\u9645\u4F7F\u7528\u5468\u671F\u3001\u6838\u5FC3\u529F\u80FD\u95ED\u73AF\u6216\u4ED3\u5E93/\u6F14\u793A\u94FE\u63A5]</span></p>
+        </li>
+      </ol>
     </section>
 
     <section class="education">
       <br>
       <h2>
         <img src=${educate_default} alt="">
-        \u6559\u80B2\u7ECF\u5386
+        \u6559\u80B2\u80CC\u666F
       </h2>
-      <p>
-      <div>
-        <h3>\u6C55\u5934\u5927\u5B66\uFF082016\u5E74~2020\u5E74\uFF09</h3>
-      </div>
-      \u8BA1\u7B97\u673A\u7CFB \u672C\u79D1</p>
-        \u82F1\u8BED\u80FD\u529B\uFF1A CET-6
-    </section>
-
-    <section class="skills">
-      <br />
-      <h2>
-        <img src=${skill_default} alt="">
-        \u6280\u80FD
-      </h2>
-      <p>\u719F\u7EC3\u4F7F\u7528 <strong>Cursor\u3001ChatGPT\u3001DeepSeek</strong> \u7B49 AI \u5DE5\u5177\u63D0\u5347\u5F00\u53D1\u6548\u7387\uFF0C\u4E86\u89E3 AI \u5E94\u7528\u7684\u57FA\u672C\u539F\u7406\u4E0E\u53D1\u5C55\u5386\u7A0B\uFF0C\u4F7F\u7528\u8FC7 <strong>MCP</strong> \u670D\u52A1\u5E76\u4E86\u89E3\u5176\u5F00\u53D1\u6D41\u7A0B</p>
-      <p>\u719F\u6089 <strong>Tailwind\u3001sass\u3001less</strong> \u9875\u9762\u5E03\u5C40\uFF0C\u719F\u7EC3\u4F7F\u7528 Flex \u8FDB\u884C\u54CD\u5E94\u5F0F\u8BBE\u8BA1\uFF0C\u80FD\u5B9E\u73B0\u9AD8\u8FD8\u539F\u5EA6\u7684\u89C6\u89C9\u7A3F\u843D\u5730</p>
-      <p>\u719F\u7EC3\u4F7F\u7528 <strong>React</strong> \u548C <strong>React Native</strong>\uFF0C\u5305\u62EC Hooks\u3001\u7EC4\u4EF6\u5316\u5F00\u53D1\uFF0C\u4EE5\u53CA Ant Design \u7B49 UI \u6846\u67B6</p>
-      <p>\u719F\u6089 <strong>Node.js</strong> \u670D\u52A1\u7AEF\u5F00\u53D1\uFF0C\u638C\u63E1 Express \u548C Fastify \u7B49 Web HTTP \u6846\u67B6\uFF1B\u719F\u6089 NestJS \u6846\u67B6\uFF0C\u5E76\u5177\u5907\u4F7F\u7528 Prisma\u3001TypeORM \u7B49 ORM \u5DE5\u5177\u64CD\u4F5C\u6570\u636E\u5E93\u3001\u4F18\u5316\u7D22\u5F15\u548C\u67E5\u8BE2\u6027\u80FD\u7684\u80FD\u529B</p>
-      <p>\u719F\u6089 <strong>Jenkins</strong> \u81EA\u52A8\u5316\u90E8\u7F72\u4E0E CI/CD \u6D41\u7A0B\u914D\u7F6E\uFF0C\u638C\u63E1 Docker \u955C\u50CF\u6784\u5EFA\u4E0E\u7BA1\u7406\uFF1B\u719F\u6089 Nginx \u53CD\u5411\u4EE3\u7406\u4E0E\u8D1F\u8F7D\u5747\u8861\u8BBE\u8BA1\uFF0C\u7BA1\u7406\u524D\u7AEF\u670D\u52A1\u5668</p>
-      <p>\u719F\u6089 <strong>AntV G6</strong> \u56FE\u53EF\u89C6\u5316\uFF0C\u62E5\u6709 vue\u3001\u5FAE\u4FE1\u5C0F\u7A0B\u5E8F\u7B49\u5E94\u7528\u5F00\u53D1\u7ECF\u9A8C\u3002\u5177\u5907 <strong>\u524D\u7AEF + \u670D\u52A1\u7AEF + DevOps</strong> \u4E00\u4F53\u5316\u80FD\u529B</p>
-      <br>
-      <br>
-    </section>
-
-    <section class="projects">
-      <h2>
-        <img src=${work_default} alt="">
-        \u5DE5\u4F5C\u7ECF\u5386
-      </h2>
-      <ol>
-        <li>
-          <header>
-            <h2>\u552F\u601D\u7535\u5B50\u5546\u52A1\uFF08Akulaku\uFF09</h2>
-            <br>
-          </header>
-          <p><strong>2023.04--2025.05</strong></p>
-          <h4>\u5DE5\u4F5C\u63CF\u8FF0</h4>
-          <p>
-            \u8D1F\u8D23\u7EF4\u62A4\u81EA\u52A8\u5316\u7FFB\u8BD1\u5E73\u53F0\uFF08NestJS\uFF09\uFF0C\u5728\u804C\u671F\u95F4\u5BF9\u7FFB\u8BD1\u5E73\u53F0\u505A\u4E86\u4E00\u6B21\u5F7B\u5E95\u91CD\u6784\uFF0C\u63D0\u5347\u4E86\u5E73\u53F0\u7684\u53EF\u7EF4\u62A4\u6027\u4E0E\u53EF\u7528\u6027\uFF1B\u7EF4\u62A4\u591A\u5957\u91D1\u878D\u98CE\u63A7\u7BA1\u7406\u7CFB\u7EDF\uFF0C\u57FA\u4E8E\u5FAE\u524D\u7AEF\u67B6\u6784\u517C\u5BB9\u591A\u4E2A\u98CE\u63A7\u5DE5\u7A0B\u7684\u5386\u53F2\u7248\u672C\u5171\u540C\u8FD0\u884C\uFF0C\u8D1F\u8D23\u5386\u53F2\u529F\u80FD\u7684\u6E10\u8FDB\u5F0F\u91CD\u6784\u5347\u7EA7\u3002
-          </p>
-          <h4>\u53C2\u4E0E\u4EE5\u4E0B\u9879\u76EE\uFF1A</h4>
-          <li><em>\u81EA\u52A8\u5316\u7FFB\u8BD1\u7CFB\u7EDF</em></li>
-          <p>\u7EF4\u62A4\u57FA\u4E8E nestjs \u5F00\u53D1\u7684\u7FFB\u8BD1\u7CFB\u7EDF\uFF0C\u63A5\u5165 google \u81EA\u52A8\u7FFB\u8BD1 api\uFF0C\u63D0\u4F9B\u4E00\u952E\u7FFB\u8BD1\u53CA\u7BA1\u7406\u670D\u52A1</p>
-          <p>\u91CD\u6784\u7FFB\u8BD1\u6587\u6848\u63D0\u53D6\u6A21\u5757\uFF0C\u7528 <strong>AST \u8BED\u6CD5\u89E3\u6790</strong>\u66FF\u6362\u6B63\u5219\u8868\u8FBE\u5F0F\uFF0C\u63D0\u5347\u7FFB\u8BD1\u6587\u6848\u63D0\u53D6\u7684\u51C6\u786E\u7387</p>
-          <p>\u91CD\u6784\u539F\u6709\u7FFB\u8BD1\u7CFB\u7EDF\uFF0C\u5C06\u539F\u672C\u5355\u9879\u76EE\u5355\u90E8\u7F72\u7684\u7CFB\u7EDF\u67B6\u6784\u4F18\u5316\u4E3A\u652F\u6301\u591A\u9879\u76EE\u5171\u90E8\u7F72\uFF0C\u964D\u4F4E\u90E8\u7F72\u9891\u7387\u7EA6 70%\uFF0C\u5E76\u63D0\u5347\u8D44\u6E90\u590D\u7528\u7387\u4E0E\u7CFB\u7EDF\u53EF\u7EF4\u62A4\u6027</p>
-          <p>\u4F7F\u7528 <strong>monorepo</strong> \u9879\u76EE\u7ED3\u6784\u6574\u5408\u524D\u540E\u7AEF\u5E94\u7528\uFF0C\u5B9E\u73B0\u4E00\u952E\u6253\u5305\u4E0E\u8C03\u8BD5</p>
-          <p>\u91CD\u6784\u6570\u636E\u5B58\u50A8\u65B9\u6848\uFF0C\u7531\u672C\u5730 SQLite \u8FC1\u79FB\u81F3\u7EBF\u4E0A MySQL\uFF0C\u63D0\u5347\u7CFB\u7EDF\u5E76\u53D1\u5904\u7406\u80FD\u529B\u4E0E\u6570\u636E\u4E00\u81F4\u6027</p>
-          <p>\u5C06\u539F\u672C\u7684\u624B\u52A8\u670D\u52A1\u5668\u90E8\u7F72\u6539\u4E3A jenkins \u81EA\u52A8\u5316\u90E8\u7F72\uFF0C\u5E76\u63D0\u4F9B docker \u955C\u50CF\u90E8\u7F72\uFF0C\u964D\u4F4E\u90E8\u7F72\u590D\u6742\u5EA6</p>
-          <p>\u589E\u52A0\u6587\u6848\u64CD\u4F5C\u8BB0\u5F55\u529F\u80FD\uFF0C\u8FFD\u8E2A 100% \u64CD\u4F5C\u884C\u4E3A\uFF0C\u6709\u6548\u63D0\u5347\u95EE\u9898\u6392\u67E5\u6548\u7387</p>
-          <p><strong>\u6280\u672F\u6808\uFF1Areact + nestjs + prisma + mysql + jenkins + docker</strong></p>
-          <div class="page2"></div>
-          <li><em>\u98CE\u63A7\u7BA1\u7406\u7CFB\u7EDF</em></li>
-          <p>\u8D1F\u8D23\u7EF4\u62A4 Akulaku \u91D1\u878D\u90E8\u95E8\u7684\u98CE\u63A7\u7BA1\u7406\u7CFB\u7EDF\u524D\u7AEF\uFF0C\u7EF4\u62A4\u98CE\u63A7\u76F8\u5173\u4E1A\u52A1\u5982\u89C4\u5219\u6D41\u914D\u7F6E\u3001\u51B3\u7B56\u5F15\u64CE\u3001\u98CE\u63A7\u5BA1\u6838\u3001\u98CE\u9669\u5173\u7CFB\u56FE\u67E5\u8BE2\u7B49</p>
-          <p>\u72EC\u7ACB\u652F\u6301 6 \u4E2A\u98CE\u63A7\u7CFB\u7EDF\u7684\u5F00\u53D1\u5DE5\u4F5C\uFF0C\u5728\u804C\u671F\u95F4\u9700\u6C42\u4EA4\u4ED8\u8D28\u91CF\u4E0E\u901F\u5EA6\u5747\u826F\u597D</p>
-          <p>\u5728\u9879\u76EE\u4E2D\u4F7F\u7528 <strong>Cursor AI</strong> \u5206\u6790\u5386\u53F2\u4EE3\u7801\u903B\u8F91\u5E76\u5B8C\u6210\u591A\u4E2A\u529F\u80FD\u7684\u91CD\u6784\uFF0C\u663E\u8457\u51CF\u5C11\u91CD\u590D\u5F00\u53D1\uFF0C\u76F8\u5173\u9700\u6C42\u4E0A\u7EBF\u65F6\u95F4\u7F29\u77ED\u7EA6 30%</p>
-          <p>\u5728\u9879\u76EE\u4E2D\u5F15\u5165\u63A5\u53E3\u8BF7\u6C42\u7EA7\u7F13\u5B58\u673A\u5236\uFF0C\u5E76\u5BF9\u5DE5\u7A0B\u6574\u4F53\u8BF7\u6C42\u505A\u68B3\u7406\uFF0C\u63D0\u5347\u5386\u53F2\u5DE5\u7A0B\u63A5\u53E3\u8BF7\u6C42\u7684\u590D\u7528\u7387 50%+</p>
-          <p>\u57FA\u4E8E <strong>iframe + postMessage</strong> \u5B9E\u73B0\u4E0E\u7B2C\u4E09\u65B9\u5BA1\u6838\u901A\u9053\u7684\u8DE8\u57DF\u901A\u4FE1\uFF0C\u652F\u6301\u591A\u4E2A\u7B2C\u4E09\u65B9\u5BA1\u6838\u670D\u52A1\uFF08\u5982\u751C\u5FC3\u89C6\u9891\u3001adu \u8BED\u97F3\uFF09\u7684\u65E0\u7F1D\u96C6\u6210</p>
-          <p><strong>\u6280\u672F\u6808\uFF1Areact + g6 + antd + monorepo</strong></p>
-          <li><em>\u56FE\u6570\u636E\u53EF\u89C6\u5316\u5F00\u53D1</em></li>
-          <p>\u4ECE\u96F6\u642D\u5EFA\u56FE\u6570\u636E\u53EF\u89C6\u5316\u5E73\u53F0\uFF0C\u6EE1\u8DB3\u591A\u7CFB\u7EDF\u96C6\u6210\u4E0E\u4EA4\u4E92\u5206\u6790\u9700\u6C42</p>
-          <p>\u72EC\u7ACB\u652F\u6301 3 \u4E2A\u7BA1\u7406\u7CFB\u7EDF\u7684\u53EF\u89C6\u5316\u67E5\u8BE2\u63A5\u5165\uFF0C\u5728\u804C\u671F\u95F4\u9700\u6C42\u4EA4\u4ED8\u8D28\u91CF\u4E0E\u901F\u5EA6\u5747\u826F\u597D</p>
-          <p>\u57FA\u4E8E <strong>G6</strong> \u5B9E\u73B0\u8282\u70B9\u3001\u8FB9\u3001\u5E03\u5C40\u7B97\u6CD5\u7684\u81EA\u5B9A\u4E49\u5C01\u88C5</p>
-          <p>\u7F16\u5199\u5E73\u53F0\u9002\u914D\u5668\uFF0C\u4F7F\u5176\u53EF\u5D4C\u5165 Vue \u548C React \u9879\u76EE\uFF0C\u652F\u6301\u4E0D\u540C\u6280\u672F\u6808\u67B6\u6784\u96C6\u6210\uFF1B\u5E73\u53F0\u90E8\u7F72\u540E\u652F\u6491\u591A\u4E2A\u4E1A\u52A1\u90E8\u95E8\u8FDB\u884C\u56FE\u6570\u636E\u5206\u6790\uFF0C\u67E5\u8BE2\u6548\u7387\u63D0\u5347 50%+</p>
-          <p><strong>\u6280\u672F\u6808\uFF1Areact + g6</strong></p>
-        </li>
-
-        <li>
-          <header>
-            <h2>\u6D82\u9E26\u667A\u80FD</h2>
-            <br>
-          </header>
-          <p><strong>2021.07--2022.10</strong></p>
-          <h4>\u5DE5\u4F5C\u63CF\u8FF0</h4>
-          <p>
-            \u57FA\u4E8E <strong>React Native</strong> \u548C\u516C\u53F8\u81EA\u7814\u5C0F\u7A0B\u5E8F\uFF0C\u7814\u53D1 iot \u79FB\u52A8\u7AEF\u4FE1\u606F\u63A7\u5236\u7CFB\u7EDF\uFF0C\u5E76\u5B8C\u7F8E\u914D\u9002\u5B89\u5353\u7AEF\u548C ios \u7AEF\uFF1B\u8D1F\u8D23\u516C\u53F8 iot \u8BBE\u5907\u79FB\u52A8\u7AEF\u9875\u9762\u5F00\u53D1\uFF0C\u4E0E\u5B89\u5353\u3001ios\u3001\u5D4C\u5165\u5F0F\u3001\u4E91\u7AEF\u8FDB\u884C\u591A\u7AEF\u8054\u8C03\u3002
-          </p>
-          <h4>\u53C2\u4E0E\u4EE5\u4E0B\u9879\u76EE\uFF1A</h4>
-          <li><em>\u53CC\u6A21\u84DD\u7259\u8033\u673A\u3001\u5B9A\u4F4D\u5668\u53CA RN \u7EC4\u4EF6\u6574\u7406</em></li>
-          <p>\u7814\u53D1\u63A7\u5236\u84DD\u7259\u8033\u673A\u548C\u5B9A\u4F4D\u5668\u7684 RN app \u9875\u9762</p>
-          <p>\u63A7\u5236\u786C\u4EF6\u8BBE\u5907\uFF0C\u5982\u8033\u673A\u97F3\u91CF\u3001eq \u9891\u7387\u66F2\u7EBF\u8C03\u6574\u3001\u5730\u7406\u4F4D\u7F6E\u5C55\u793A\u3001\u65AD\u94FE\u5BFB\u56DE\u3001\u84DD\u7259\u6539\u540D\u3001\u84DD\u7259\u914D\u5BF9\u3001\u91CD\u7F6E\u84DD\u7259\u7B49\u57FA\u7840\u529F\u80FD</p>
-          <p>\u591A\u7248\u672C UI \u5E76\u7EF4\u62A4\uFF0C\u901A\u8FC7 Subtree \u7BA1\u7406\u5171\u540C\u4EE3\u7801</p>
-          <p><strong>\u6280\u672F\u6808\uFF1AReact Native</strong></p>
-          <div class="page2"></div>
-          <li><em>\u81EA\u7814\u5C0F\u7A0B\u5E8F\u7814\u53D1</em></li>
-          <p>\u8BE5\u5C0F\u7A0B\u5E8F\u57FA\u4E8E\u5FAE\u4FE1\u5C0F\u7A0B\u5E8F\u57FA\u7840\u81EA\u7814\uFF0C\u4F7F\u7528 Taro \u6846\u67B6\u8FDB\u884C\u5F00\u53D1</p>
-          <p>\u53EF\u5BF9\u516C\u53F8\u65D7\u4E0B\u6240\u6709 iot \u8BBE\u5907\u8FDB\u884C\u63A7\u5236\u7684\u5C0F\u7A0B\u5E8F\uFF0C\u5165\u53E3\u5728\u516C\u53F8\u7814\u53D1 app \u6700\u4E0A\u65B9</p>
-          <p>\u652F\u6301\u5C55\u793A\u8BBE\u5907\u4F20\u611F\u5668\u91C7\u96C6\u4FE1\u606F\uFF0C\u5982\u6E29\u5EA6\u3001\u6E7F\u5EA6</p>
-          <p>\u652F\u6301\u8BBE\u5907\u5FEB\u6377\u64CD\u63A7\uFF0C\u5982\u5F00\u5173\u3001\u706F\u5149\u989C\u8272\u3001\u8033\u673A\u97F3\u91CF</p>
-          <p>\u63D0\u4F9B\u5B9A\u65F6\u63A7\u5236\u529F\u80FD</p>
-          <p><strong>\u6280\u672F\u6808\uFF1A\u6D82\u9E26\u5C0F\u7A0B\u5E8F</strong></p>
-        </li>
-
-        <li>
-          <header>
-            <h2>\u82F9\u679C\u6811\u79D1\u6280\uFF08QTrade\u503A\u5238\u4EA4\u6613\u5E73\u53F0\uFF09</h2>
-            <br>
-          </header>
-          <p><strong>2020.06--2021.07</strong></p>
-          <h4>\u5DE5\u4F5C\u63CF\u8FF0</h4>
-          <p>
-            \u57FA\u4E8E<strong>\u817E\u8BAF\u4F01\u70B9</strong>\u4E92\u52A8\u5E73\u53F0\uFF0C\u5F00\u53D1\u4E8C\u7EA7\u503A\u5238\u4EA4\u6613\u7CFB\u7EDF\u3002
-          </p>
-          <h4>\u53C2\u4E0E\u4EE5\u4E0B\u9879\u76EE\uFF1A</h4>
-          <li><em>\u503A\u5238\u4EA4\u6613\u7CFB\u7EDF\u7EF4\u62A4\u548C\u524D\u7AEF\u7EC4\u4EF6\u5E93\u7F51\u9875\u90E8\u7F72</em></li>
-          <p>\u7EC4\u4EF6\u5E93\u5B98\u7F51\u9875\u9762\u4F18\u5316\u4E0E Jenkins \u6784\u5EFA\uFF0C\u4F7F\u7EC4\u4EF6\u5E93\u5B98\u7F51\u53EF\u4EE5\u5728\u5F00\u53D1\u73AF\u5883\u5C55\u793A\uFF0C\u52A0\u5F3A\u524D\u7AEF\u5F00\u53D1\u4E0E UI \u7684\u6C9F\u901A\u6548\u7387</p>
-          <p><strong>\u6280\u672F\u6808\uFF1Awebpack + Jenkins + gatsby + react + ant design \u7EC4\u4EF6</strong></p>
-          <li><em>\u8FD0\u8425\u6D3B\u52A8</em></li>
-          <p>\u5F00\u53D1 H5 \u62BD\u5956\u6D3B\u52A8\u9875\u9762\uFF0C\u5E76\u517C\u5BB9 IE \u6D4F\u89C8\u5668\uFF0C\u6210\u529F\u63A8\u5E7F\u65B0\u529F\u80FD\u5E76\u4E3A\u65B0\u529F\u80FD\u589E\u52A0\u65E5\u6D3B</p>
-          <p><strong>\u6280\u672F\u6808\uFF1Avue</strong></p>
-        </li>
-      </ol>
+      <p><strong>\u6C55\u5934\u5927\u5B66</strong> | \u8BA1\u7B97\u673A\u7CFB | \u672C\u79D1 | 2016 - 2020</p>
+      <p>\u82F1\u8BED\u80FD\u529B\uFF1ACET-6</p>
     </section>
 
     <br>
     <br>
-
   </article>`;
-  var pageEn = `<article>
-    <div class="language">
-    <img src=${trans_default} alt="">
-    \u4E2D\u6587
-    </div>
-    <section class="bio">
-      <h1 class='mid'>Ding Ning</h1>
-      <p class="mid1">
-        Female | 27 years | Front-end Engineer | Shenzhen | 5 years experience
-      </p >
-    </section>
-
-    <section class="contact">
-      <br>
-      <h2>
-        <img src=${contact_default} alt="">
-        Contact
-      </h2>
-        <p>
-          Phone\uFF1A<a class="ab" href="tel:13267790335">13267790335</a> | WeChat\uFF1Anding16 | Mail\uFF1A<a class="ab" href="mailto:16nding@gmail.com">16nding@gmail.com</a>
-        </p>
-
-        <p>Resume link\uFF1A<a class='ab' href="https://vouis.github.io/resume-cv/dist/index.html">https://vouis.github.io/resume-cv/dist/index.html</a></p>
-
-        <div class="page">
-          <p class="github">
-            <span>Github\uFF1A</span>
-            <a class='ab' href="https://github.com/vouis">https://github.com/vouis</a>
-          </p>
-        </div>
-    </section>
-
-    <section class="education">
-      <br>
-      <h2>
-        <img src=${educate_default} alt="">
-        Education
-      </h2>
-      <p>
-      <div>
-        <h3>Shantou University\uFF082016 ~ 2020\uFF09</h3>
-      </div>
-      Computer Science, Bachelor</p>
-        English\uFF1ACET-6
-    </section>
-
-    <section class="skills">
-      <br />
-      <h2>
-        <img src=${skill_default} alt="">
-        Skills
-      </h2>
-      <p>Proficient in using <strong>Cursor, ChatGPT, DeepSeek</strong> and other AI tools to improve development efficiency; understand the principles and evolution of AI applications, have used <strong>MCP</strong> services and understand their development process</p>
-      <p>Familiar with <strong>Tailwind, sass, less</strong> page layout, skilled in responsive design with Flex, able to achieve high-fidelity visual implementation</p>
-      <p>Proficient with <strong>React</strong> and <strong>React Native</strong>, including Hooks, component-based development, and UI frameworks such as Ant Design</p>
-      <p>Familiar with <strong>Node.js</strong> server-side development, master Express and Fastify web HTTP frameworks; familiar with NestJS, and capable of operating databases and optimizing indexes and query performance with Prisma and TypeORM</p>
-      <p>Familiar with <strong>Jenkins</strong> automated deployment and CI/CD configuration, master Docker image building and management; familiar with Nginx reverse proxy and load balancing, managing front-end servers</p>
-      <p>Familiar with <strong>AntV G6</strong> graph visualization, with vue and WeChat Mini Program experience. Capable of <strong>front-end + server-side + DevOps</strong> integration</p>
-      <br>
-      <br>
-    </section>
-
-    <section class="projects">
-      <h2>
-        <img src=${work_default} alt="">
-        Work Experience
-      </h2>
-      <ol>
-        <li>
-          <header>
-            <h2>Vision Electronics Commerce (Akulaku)</h2>
-            <br>
-          </header>
-          <p><strong>2023.04--2025.05</strong></p>
-          <h4>Description</h4>
-          <p>
-            Responsible for maintaining an automated translation platform (NestJS); completely refactored the platform to improve maintainability and usability. Maintained multiple financial risk-control systems based on a micro-frontend architecture, keeping historical versions of several risk-control projects running together and progressively refactoring legacy features.
-          </p>
-          <h4>Projects:</h4>
-          <li><em>Automated Translation System</em></li>
-          <p>Maintained the NestJS-based translation system and integrated Google translation API for one-click translation and management services</p>
-          <p>Refactored the copy extraction module, replacing regular expressions with <strong>AST parsing</strong> to improve accuracy</p>
-          <p>Refactored the system architecture from single-project single-deployment to multi-project shared deployment, reducing deployment frequency by about 70% and improving resource reuse and maintainability</p>
-          <p>Integrated front-end and back-end applications with a <strong>monorepo</strong> structure for one-click packaging and debugging</p>
-          <p>Migrated data storage from local SQLite to online MySQL, improving concurrency and data consistency</p>
-          <p>Replaced manual server deployment with Jenkins automation and Docker image deployment, reducing deployment complexity</p>
-          <p>Added copy operation logging to track 100% of operations, improving troubleshooting efficiency</p>
-          <p><strong>Stack: react + nestjs + prisma + mysql + jenkins + docker</strong></p>
-          <div class="page2"></div>
-          <li><em>Risk Control Management System</em></li>
-          <p>Maintained the front-end of Akulaku's financial risk-control system, covering rule-flow configuration, decision engine, risk review, and risk relationship graph queries</p>
-          <p>Independently supported development of 6 risk-control systems with good delivery quality and speed</p>
-          <p>Used <strong>Cursor AI</strong> to analyze legacy code logic and complete multiple refactorings, significantly reducing duplicate work and shortening delivery time by about 30%</p>
-          <p>Introduced request-level caching and reviewed overall requests, improving API reuse by 50%+</p>
-          <p>Implemented cross-domain communication with third-party review channels via <strong>iframe + postMessage</strong>, seamlessly integrating services such as Tianxin Video and Adu Voice</p>
-          <p><strong>Stack: react + g6 + antd + monorepo</strong></p>
-          <li><em>Graph Data Visualization</em></li>
-          <p>Built a graph data visualization platform from scratch for multi-system integration and interactive analysis</p>
-          <p>Independently supported visualization query access for 3 management systems with good delivery quality and speed</p>
-          <p>Customized nodes, edges and layout algorithms based on <strong>G6</strong></p>
-          <p>Wrote platform adapters embeddable in Vue and React projects; after deployment it supported multiple business units in graph data analysis, improving query efficiency by 50%+</p>
-          <p><strong>Stack: react + g6</strong></p>
-        </li>
-
-        <li>
-          <header>
-            <h2>Tuya Smart</h2>
-            <br>
-          </header>
-          <p><strong>2021.07--2022.10</strong></p>
-          <h4>Description</h4>
-          <p>
-            Based on <strong>React Native</strong> and the company's self-developed Mini Program, developed an IoT mobile information control system fully adapted to Android and iOS; responsible for IoT device mobile pages and multi-end joint debugging with Android, iOS, embedded and cloud teams.
-          </p>
-          <h4>Projects:</h4>
-          <li><em>Dual-mode Bluetooth earphones, locator and RN components</em></li>
-          <p>Developed RN app pages to control Bluetooth earphones and locators</p>
-          <p>Controlled hardware devices: earphone volume, EQ curve adjustment, geographic location, lost-device retrieval, Bluetooth rename/pairing/reset, etc.</p>
-          <p>Multiple UI versions maintained with shared code managed via Subtree</p>
-          <p><strong>Stack: React Native</strong></p>
-          <div class="page2"></div>
-          <li><em>Self-developed Mini Program</em></li>
-          <p>Based on WeChat Mini Program, self-developed with the Taro framework</p>
-          <p>Controls all IoT devices of the company, with entry at the top of the company's R&D app</p>
-          <p>Displays sensor data such as temperature and humidity</p>
-          <p>Supports quick device control such as switches, light colors and earphone volume</p>
-          <p>Provides scheduled control</p>
-          <p><strong>Stack: Tuya Mini Program</strong></p>
-        </li>
-
-        <li>
-          <header>
-            <h2>Apple Tree Tech (QTrade Bond Trading Platform)</h2>
-            <br>
-          </header>
-          <p><strong>2020.06--2021.07</strong></p>
-          <h4>Description</h4>
-          <p>
-            Based on the <strong>Tencent QiDian</strong> interactive platform, developed a secondary bond trading system.
-          </p>
-          <h4>Projects:</h4>
-          <li><em>Bond trading system maintenance and front-end component library web deployment</em></li>
-          <p>Optimized the component library website and built it with Jenkins so it could be displayed in the development environment, improving communication between front-end and UI</p>
-          <p><strong>Stack: webpack + Jenkins + gatsby + react + ant design</strong></p>
-          <li><em>Operational activities</em></li>
-          <p>Developed H5 lottery pages compatible with IE, successfully promoted new features and increased daily active users</p>
-          <p><strong>Stack: vue</strong></p>
-        </li>
-      </ol>
-    </section>
-
-    <br>
-    <br>
-
-  </article>`;
-  document.getElementById("app").innerHTML = isEn === "0" ? pageCn : pageEn;
-  var langBtn = document.querySelector(".language");
-  if (langBtn) {
-    langBtn.addEventListener("click", () => {
-      localStorage.setItem("isEn", isEn === "0" ? "1" : "0");
-      window.location.reload();
-    });
-  }
+  document.getElementById("app").innerHTML = page;
 })();
